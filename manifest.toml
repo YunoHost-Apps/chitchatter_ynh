@@ -5,7 +5,7 @@ name = "Chitchatter"
 description.en = "Peer-to-peer chat that is serverless, decentralized, and ephemeral"
 description.fr = "Chat peer-to-peer sans serveur, décentralisée et éphémère"
 
-version = "2026.12.20~ynh1"
+version = "2026.12.22~ynh1"
 
 maintainers = []
 
@@ -40,8 +40,8 @@ ram.runtime = "250M"
 
     # for update notification only.
     [resources.sources.main]
-    url = "https://github.com/jeremyckahn/chitchatter/archive/6f8ef15dc69c09bd89428cc4b4ec5419ecbd526b.tar.gz"
-    sha256 = "80d4a76cd9276a5b60ef9cd3ddbfff9d8440d607a2c370befd9945180dd7cab1"
+    url = "https://github.com/jeremyckahn/chitchatter/archive/a466014cb1fdd9100221709d23718c055d3ddc62.tar.gz"
+    sha256 = "f8484ab095d8a1c70470ca79b0de079365a95a3fa01613f78cbf1febc427a7fb"
     autoupdate.upstream = "https://github.com/jeremyckahn/chitchatter"
     autoupdate.strategy = "latest_github_commit"
 
